@@ -14,6 +14,7 @@ The project folder includes following folder:
 * src (C++ source code)
 * lib (helper libraries like glm for mathematics)
 * assets (all the textures/assets used in the game)
+
 The whole project is built on a "Entity-Component" architecture, while entity class refers to each of the units/sprites in the game and components describe the behavior/features of entity, e.g. the "player" entity will have:
 * transform component for its location/velocity
 * sprite component to for its texture/animation
