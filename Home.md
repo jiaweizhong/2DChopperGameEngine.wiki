@@ -6,7 +6,7 @@ Hello, welcome to Chopper War game development, this is a solid C++ project that
 ***
 
 # Setup
-The project is initially built on linux (ubuntu), but I believe it can be easily ported to other platforms with minimal changes. We do need to install some libraries that help to run the executable, such as Lua, SDL etc. The SDLSetup.txt should show the details of project setup.
+The project is initially built on linux (ubuntu), but I believe it can be easily ported to other platforms with minimal changes. We do need to install some libraries that help to run the executable, such as Lua, SDL etc. It uses a make file to compile with native gcc compiler, not extra IDE is required. The SDLSetup.txt should show the details of project setup.
 
 ***
 # Project Hierachy
