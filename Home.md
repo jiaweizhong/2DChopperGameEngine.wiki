@@ -20,6 +20,7 @@ The whole project is built on a "Entity-Component" architecture, while entity cl
 * sprite component to for its texture/animation
 * collider component to handle its collision with other entities
 * keyboard component to control its tranformation
+
 There are also several controller/manager classes that helps to boil down the problem. The UML_Chart.jpg can help you better understand the complicated class relationship:
 ![UML](https://github.com/jiaweizhong/2DChopperGameEngine/blob/main/UML_Chart.jpg)
 
