@@ -1,5 +1,5 @@
 # Summary
-Hello, welcome to Chopper War game development, this is a solid C++ project that can help to polish the OOP programming skill and get a idea how game development works. This project will also help to experience other techniques like SDL for graphics rendering, Lua scripting to manage game assets and some C++ 11 features. The project is a simple 2D game but requires lots of coding from scratch, you can controll the chopper by W (up),A(left),S(down),D(right) on the keyboard, shown in the gif demo.
+Hello, welcome to Chopper War game development, this is a solid C++ project that can help to polish the OOP programming skill and get a idea how game development works. This project will also help to experience other techniques like SDL for graphics rendering, Lua scripting to manage game assets and some C++ 11 features. The project is a simple 2D game but requires lots of coding from scratch, you can controll the chopper player by W (up),A(left),S(down),D(right) on the keyboard, and as long as it hits the enemy or hit by the projectiles, the game exits, as shown in the gif demo.
 
 ![Demo](https://github.com/jiaweizhong/2DChopperGameEngine/blob/main/Demo.gif)
 
